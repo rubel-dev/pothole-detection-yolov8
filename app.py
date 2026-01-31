@@ -3,6 +3,8 @@ from ultralytics import YOLO
 from PIL import Image
 import numpy as np
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="Pothole Detection (YOLOv8)", layout="centered")
 
 st.title(" Pothole Detection using YOLOv8")
